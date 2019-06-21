@@ -9,3 +9,4 @@ Overview: Python Glacier Evolution Model (PyGEM) is an open-source glacier evolu
 Table of Contents:
 1. Getting Started (installation, data requirements, model structure)
 2. Model Physics
+3. Running the Model
