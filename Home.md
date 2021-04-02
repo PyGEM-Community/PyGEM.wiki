@@ -1,4 +1,4 @@
-Python Glacier Evolution Model “PyGEM” Manual
+# Python Glacier Evolution Model “PyGEM” Manual
 
 David R. Rounce and Regine Hock
 
